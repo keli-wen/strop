@@ -1,0 +1,24 @@
+# Local thinking / design scratch — kept private, not published
+contexts/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+
+# Runs / eval artifacts
+.runs/
+
+# Secrets
+.env
+
+# gold-merge backups (transient)
+*.premerge.bak

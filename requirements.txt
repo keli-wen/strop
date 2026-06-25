@@ -1,0 +1,3 @@
+# Strop — standalone scripts (inference primitive + transfer tests).
+# Provider-agnostic via the OpenAI-compatible client (deepseek / kimi / gemini / openai / ...).
+openai>=1.30
